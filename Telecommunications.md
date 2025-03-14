@@ -19,7 +19,8 @@ Always keep geometry in mind when designing your constellations. Satellites can 
 ### How to choose the optimal antenna
 First off, let's cover some basic terminology. An omnidirectional antenna transmits in all directions equally. It's like a candle - it provides light in all directions, but this light isn't very bright. A directional antenna, on the other hand, transmits primarily in one direction - just like a flashlight. Omnidirectional antennas are easy to use, and they are sufficient for the early contracts, but they are never the best choice, unless you know exactly what are you doing.
 
-Next term is beamwidth. The beamwidth forms a transmission cone - all radio energy is getting focused inside this cone, but not equally distributed. This is the angle $\alpha$ between the cone axis and the line segments.
+Next term is beamwidth. The beamwidth forms a transmission cone - all radio energy is getting focused inside this cone, but not equally distributed. This is the angle $\alpha$ between the cone axis and the line segments.  
+Near Future Exploration mod is recommended because of it's wide selection of different antennas.
 
 ![image](https://github.com/user-attachments/assets/344473af-a1c6-468b-ac34-719f27c7d303)
 
