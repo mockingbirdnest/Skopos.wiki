@@ -28,11 +28,11 @@ Now let's bring in some math.
 ![image](https://github.com/user-attachments/assets/fbc98b52-205f-44ee-973f-6136cb9822d1)
 
 
-$$H=SG\geq\frac{R}{sin(\alpha)}-R=R\left(\frac{1}{sin(\alpha)} -1\right) $$ - this equation is used to calculate the minimum orbit's heigth for a given beamwidth, which allows to cover the whole visible Earth's disk.
+$$H=SG\geq\frac{R}{\sin(\alpha)}-R=R\left(\frac{1}{\sin(\alpha)} -1\right) $$ - this equation is used to calculate the minimum orbit's height for a given beamwidth, which allows to cover the whole visible Earth's disk.
 
-$$\alpha \geq arcsin\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the minimum antenna's beamwidth for a given altitude(for example, when designing a geostationary satellite)
+$$\alpha \geq \arcsin\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the minimum antenna's beamwidth for a given altitude(for example, when designing a geostationary satellite)
 
-$$\beta = arccos\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the angular radius of the visible Earth's disk. For equatorial plane this angle is the maximum latitude visible from the satellite.
+$$\beta = \arccos\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the angular radius of the visible Earth's disk. For equatorial plane this angle is the maximum latitude visible from the satellite.
 
 If you did everything right, this is how your antenna cones should look like - the 10dB(outer) cone just barely touches the Earth.
 ![image](https://github.com/user-attachments/assets/e1f52f10-62d2-46f0-8631-38ffb3e382e0)
