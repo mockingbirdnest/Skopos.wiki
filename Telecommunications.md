@@ -22,7 +22,7 @@ First off, let's cover some basic terminology. An omnidirectional antenna transm
 Next term is beamwidth. The beamwidth forms a transmission cone - all radio energy is getting focused inside this cone, but not equally distributed. This is the angle $\alpha$ between the cone axis and the line segments.  
 Near Future Exploration mod is recommended because of it's wide selection of different antennas.
 
-![image](https://github.com/user-attachments/assets/344473af-a1c6-468b-ac34-719f27c7d303)
+![image](https://i.imgur.com/JZ5jZMI.png)
 
 Now let's bring in some math.
 ![](https://i.imgur.com/7pypAtY.png)
