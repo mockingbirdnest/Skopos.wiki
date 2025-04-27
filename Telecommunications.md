@@ -25,17 +25,19 @@ Near Future Exploration mod is recommended because of it's wide selection of dif
 ![image](https://github.com/user-attachments/assets/344473af-a1c6-468b-ac34-719f27c7d303)
 
 Now let's bring in some math.
-![image](https://github.com/user-attachments/assets/fbc98b52-205f-44ee-973f-6136cb9822d1)
+![](https://i.imgur.com/7pypAtY.png)
 
+$$\alpha=Beamwidth | \beta = MaximumLatitude | H=OrbitHeight | SG=LineLength | R=EarthRadius $$ (6378km)
 
-$$H=SG\geq\frac{R}{\sin(\alpha)}-R=R\left(\frac{1}{\sin(\alpha)} -1\right) $$ - this equation is used to calculate the minimum orbit's height for a given beamwidth, which allows to cover the whole visible Earth's disk.
+$$H=SG=\frac{R}{\sin\left(\frac{\alpha}{2}\right)}-R=R\left(\frac{1}{\sin\left(\frac{\alpha}{2}\right)}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth, which allows the antenna to be able to see the entire visible disk of Earth.
 
-$$\alpha \geq \arcsin\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the minimum antenna's beamwidth for a given altitude(for example, when designing a geostationary satellite)
+$$\alpha=2\cdot\arcsin\left(\frac{R}{R+H}\right)$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude (for example, when designing a geostationary satellite).
 
-$$\beta = \arccos\left(\frac{R}{H+R}\right)$$ - this equation is used to calculate the angular radius of the visible Earth's disk. For equatorial plane this angle is the maximum latitude visible from the satellite.
+$$\beta=\arccos\left(\frac{R}{R+H}\right)$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude (max of 90°). For an equatorial orbit this angle is the maximum latitude visible from the satellite.
 
-If you did everything right, this is how your antenna cones should look like - the 10dB(outer) cone just barely touches the Earth.
-![image](https://github.com/user-attachments/assets/e1f52f10-62d2-46f0-8631-38ffb3e382e0)
+You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (pink) cone is 1 beamwidth in angular diameter, and has a 3 dB penalty (2x less reception) for being on the edge of it. The secondary (white) cone is 2 beamwidths in angular diameter, and has a 10 dB penalty (10x less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
+![image](https://github.com/user-attachments/assets/f0b32dc1-2402-4e84-b93a-fe209525ab49)
+![image](https://github.com/user-attachments/assets/d053fd62-b062-43e3-b20f-1fea3b541e57)
 
 
 ### Power requirements
@@ -43,8 +45,6 @@ If you did everything right, this is how your antenna cones should look like - t
 Now let's talk power. In order to figure out how much transmit power our antenna should have, we need to use the antenna planner.
 ![image](https://github.com/user-attachments/assets/1a92e893-7dc1-4a48-907f-04b23e1ac6f5)
 
-Click the Antenna planner button(1), choose the desired ground station and set the desired orbit's altitude. First, crank the transmit power slider(2) all the way to the right to get an idea about the upper theoretical bandwidth limit(check the achieved rate (3)). After that, adjust the power slider to the lowest value still allowing to transmit at max rate(or the rate of your preference). Done!? Not yet. The problem is, the antenna planner doesn't take into account pointing losses. For example, if we want to transmit to Moscow from an equatorial satellite aimed at the center of the Earth, we're gonna experience significant pointing losses, thus never achieving the planned rate. What should we do? Add more power! How much? Remember the 10dB cone mentioned earlier? It's called that for a reason - any station located at the very edge of the transmission cone, will experience exactly 10dB of pointing losses! So, all we need to do is to add 10 dBm(+1 for margins) of transmit power and we're done!
+Click the Antenna planner button(1), choose the desired ground station and set the desired orbit's altitude. First, crank the transmit power slider(2) all the way to the right to get an idea about the upper theoretical bandwidth limit(check the achieved rate (3)). After that, adjust the power slider to the lowest value still allowing to transmit at max rate(or the rate of your preference). Done!? Not yet. The problem is, the antenna planner doesn't take into account pointing losses. For example, if we want to transmit to Moscow from an equatorial satellite aimed at the center of the Earth, we're gonna experience significant pointing losses, thus never achieving the planned rate. What should we do? Add more power! All we need to do is to add 3 dBm (+1 for margins) of transmit power to offset the 3 dB penalty, and we're done! We could do the same with the 10 dB cone, but by that point the pointing losses will be very severe. Additionally, if we decrease our antenna's gain by 6 dB, we would worsen the efficiency of the antenna but increase our beamwidth by 2x, and therefore we could go to a lower altitude and still have Earth within the primary cone, meaning that we could save 1 dBm of transmit power in comparison to using the secondary cone of the higher gain antenna yet still get the same reception at the same altitude.
 
 It's worth noting that not all ground stations are equal. If your satellite serves a connection for a station weaker than planned, it's gonna need to use more power than expected. But I'm sure now you'll be able to deal with such kind of issues.
-
-It's also worth noting that the transmit power distribution inside the cone is not uniform. The outer(white) cone is a 10dB cone, the inner one(pink) - 3dB. So the losses are >3x lower, but the angle for 3dB cone is only half of the outer one. So it may be beneficial to use a lower gain antenna with lower pointing losses if you're short on power.
