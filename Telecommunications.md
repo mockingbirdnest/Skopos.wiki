@@ -27,15 +27,16 @@ Near Future Exploration mod is recommended because of it's wide selection of dif
 Now let's bring in some math.
 ![](https://i.imgur.com/7pypAtY.png)
 
-In the foregoing figure, $$\alpha$$ is the beam width, $$H$$ the altitude of the spacecraft, and $$R$$ is the radius of the Earth.
+In the foregoing figure, $$\alpha_i$$ is the angle subtended by the Earth from spacecraft $$i$$ located at $$S_i$$; $$R$$ is the radius of the Earth.
+The following treatment applies to both satellites $$i=1$$ and $$i=2$$, where we let $$S$$ stand for $$S_i$$ and $$\alpha$$ stand for $$\alpha_i$$ Let $$H$$ be the altitude of the spacecraft, $$H=SG$$.
 
-$$H=SG=\frac{R}{\sin\left(\frac{\alpha}{2}\right)}-R=R\left(\frac{1}{\sin\left(\frac{\alpha}{2}\right)}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth, which allows the antenna to be able to see the entire visible disk of Earth.
+$$H=\frac{R}{\sin\ \frac{\alpha}{2}}-R=R\left(\frac{1}{\sin\ \frac{\alpha}{2}}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth $$\alpha$$, which allows the antenna to be able to see the entire visible disk of Earth.
 
-$$\alpha=2\cdot\arcsin\left(\frac{R}{R+H}\right)$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude (for example, when designing a geostationary satellite).
+$$\alpha=2\ \arcsin\ \frac{R}{R+H}$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude $$H$$ (for example, when designing a geostationary satellite).
 
-$$\beta=\arccos\left(\frac{R}{R+H}\right)$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude (max of 90°). For an equatorial orbit this angle is the maximum latitude visible from the satellite.
+$$\beta=\arccos\ \frac{R}{R+H}$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude $$H$$. The angle $$\beta$$ is always less than 90°, that is, less than half of the Earth is visible. For an equatorial orbit, $$\beta$$ is the maximum latitude visible from the satellite.
 
-You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (dark pink) cone is 1 beamwidth in angular diameter, and has a 3 dB penalty (2x less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in angular diameter, and has a 10 dB penalty (10x less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
+You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (dark pink) cone is 1 beamwidth in angular diameter, and has a 3 dB penalty (2× less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in angular diameter, and has a 10 dB penalty (10× less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
 ![image](https://github.com/user-attachments/assets/f0b32dc1-2402-4e84-b93a-fe209525ab49)
 ![image](https://github.com/user-attachments/assets/d053fd62-b062-43e3-b20f-1fea3b541e57)
 
