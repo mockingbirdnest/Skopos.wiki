@@ -1,5 +1,3 @@
-# Tips for RP-1 telecommunications contracts
-
 ## Constellation design
 
 A single satellite in MEO (at a sufficiently high altitude to be above the horizon for the stations to be linked) should be sufficient to satisfy all of the experimental contracts. However, bear in mind that once sustained connections are required, more satellites are needed. The following are possible:
