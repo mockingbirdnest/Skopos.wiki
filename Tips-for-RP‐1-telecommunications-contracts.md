@@ -19,7 +19,8 @@ First off, let's cover some basic terminology. An omnidirectional antenna transm
 
 Near Future Exploration mod is recommended because of its wide selection of different antennas.
 
-Next term is beamwidth (here specifically the half-power beam width). Half the radio energy is getting focused inside of a cone, although it is not equally distributed within that cone. The beamwidth is the aperture (See Figure 1) of that cone.
+Next term is beamwidth (here specifically the half-power beam width). 
+The power transmitted by a directional antenna pointed along some axis falls off as angle to that axis increases.  At some angle, that power is half of what it is on the axis. That angle is the beamwidth. Within a cone whose aperture (see Figure 1) is the beamwidth, any receiver receives at least half of the power it would receive if the transmitting antenna were pointed directly at that receiver.
 
 | Figure 1. A cone with aperture $$2\theta$$. |
 |---|
