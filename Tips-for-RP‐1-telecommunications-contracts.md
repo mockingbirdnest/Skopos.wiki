@@ -17,8 +17,9 @@ Always keep geometry in mind when designing your constellations. Satellites can 
 ### How to choose the optimal antenna
 First off, let's cover some basic terminology. An omnidirectional antenna transmits in all directions equally. It's like a candle - it provides light in all directions, but this light isn't very bright. A directional antenna, on the other hand, transmits primarily in one direction - just like a flashlight. Omnidirectional antennas are easy to use, and they are sufficient for the early contracts, but they are never the best choice, unless you know exactly what are you doing.
 
-Next term is beamwidth. The beamwidth forms a transmission cone - all radio energy is getting focused inside this cone, but not equally distributed. This is the angle $\alpha$ between the cone axis and the line segments.  
-Near Future Exploration mod is recommended because of it's wide selection of different antennas.
+Near Future Exploration mod is recommended because of its wide selection of different antennas.
+
+Next term is beamwidth (here specifically the half-power beam width). Half the radio energy is getting focused inside of a cone, although it is not equally distributed within that cone. The beamwidth is the aperture $\alpha$ of that cone.
 
 ![image](https://i.imgur.com/JZ5jZMI.png)
 
@@ -34,7 +35,7 @@ $$\alpha=2\ \arcsin\ \frac{R}{R+H}$$ - This equation is used to calculate the mi
 
 $$\beta=\arccos\ \frac{R}{R+H}$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude $$H$$. The angle $$\beta$$ is always less than 90°, that is, less than half of the Earth is visible. For an equatorial orbit, $$\beta$$ is the maximum latitude visible from the satellite.
 
-You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (dark pink) cone is 1 beamwidth in angular diameter, and has a 3 dB penalty (2× less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in angular diameter, and has a 10 dB penalty (10× less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
+You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (dark pink) cone is 1 half-power beamwidth in aperture; it has a 3 dB penalty (2× less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in aperture, and has a 10 dB penalty (10× less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
 ![image](https://github.com/user-attachments/assets/f0b32dc1-2402-4e84-b93a-fe209525ab49)
 ![image](https://github.com/user-attachments/assets/d053fd62-b062-43e3-b20f-1fea3b541e57)
 
