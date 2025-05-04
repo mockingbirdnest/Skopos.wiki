@@ -27,9 +27,9 @@ Near Future Exploration mod is recommended because of it's wide selection of dif
 Now let's bring in some math.
 ![](https://i.imgur.com/7pypAtY.png)
 
-$$\alpha=Beamwidth | \beta = MaximumLatitude | H=OrbitHeight | S̅G̅=LineLength | R=EarthRadius $$ (6378km)
+$$\alpha=Beamwidth | \beta = MaximumLatitude | H=OrbitHeight | SG=LineLength | R=EarthRadius $$ (6378km)
 
-$$H=S̅G̅=\frac{R}{\sin\left(\frac{\alpha}{2}\right)}-R=R\left(\frac{1}{\sin\left(\frac{\alpha}{2}\right)}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth, which allows the antenna to be able to see the entire visible disk of Earth.
+$$H=SG=\frac{R}{\sin\left(\frac{\alpha}{2}\right)}-R=R\left(\frac{1}{\sin\left(\frac{\alpha}{2}\right)}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth, which allows the antenna to be able to see the entire visible disk of Earth.
 
 $$\alpha=2\cdot\arcsin\left(\frac{R}{R+H}\right)$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude (for example, when designing a geostationary satellite).
 
