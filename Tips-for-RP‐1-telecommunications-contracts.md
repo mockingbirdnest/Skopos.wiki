@@ -36,7 +36,7 @@ $$H=\frac{R}{\sin\ \frac{\alpha}{2}}-R=R\left(\frac{1}{\sin\ \frac{\alpha}{2}}-1
 
 $$\alpha=2\ \arcsin\ \frac{R}{R+H}$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude $$H$$ (for example, when designing a geostationary satellite).
 
-$$\beta=\arccos\ \frac{R}{R+H}$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude $$H$$. The angle $$\beta$$ is always less than 90°, that is, less than half of the Earth is visible, which is the maximum for any sphere at infinity. For an equatorial orbit, $$\beta$$ is the maximum latitude visible from the satellite.
+$$\beta=\arccos\ \frac{R}{R+H}$$ - This equation is used to calculate the size of the visible sector of Earth for a given altitude $$H$$, as measured by its half-aperture. The angle $$\beta$$ is always less than 90°, that is, less than half of the Earth is visible, which is the maximum for any sphere at infinity. For an equatorial orbit, $$\beta$$ is the maximum latitude visible from the satellite.
 
 As can be seen from the figure, a satellite at lower altitude, such as $$S_1$$, requires a larger beamwidth (and thus a dish with a smaller gain) to cover the visible portion of the Earth, which is itself smaller. A satellite at a higher altitude, such as $$S_2$$, can use a narrower beam (a dish with a higher gain) to cover the visible portion of the Earth, which may be nearly half the Earth.
 
