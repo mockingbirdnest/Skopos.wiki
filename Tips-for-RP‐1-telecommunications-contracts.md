@@ -38,7 +38,9 @@ $$\alpha=2\ \arcsin\ \frac{R}{R+H}$$ - This equation is used to calculate the mi
 
 $$\beta=\arccos\ \frac{R}{R+H}$$ - This equation is used to calculate half of the angular size of the visible disk of Earth for a given altitude $$H$$. The angle $$\beta$$ is always less than 90°, that is, less than half of the Earth is visible. For an equatorial orbit, $$\beta$$ is the maximum latitude visible from the satellite.
 
-You'll notice that there's two satellites in the diagram above. Real Antennas gives us two cones as a guide to how strong the dB penalty will be. The primary (dark pink) cone is 1 half-power beamwidth in aperture; it has a 3 dB penalty (2× less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in aperture, and has a 10 dB penalty (10× less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
+As can be seen from the figure, a satellite at lower altitude, such as $$S_1$$, requires a larger beamwidth (and thus a dish with a smaller gain) to cover the visible portion of the Earth, which is itself smaller. A satellite at a higher altitude, such as $$S_2$$, can use a narrower beam (a dish with a higher gain) to cover the visible portion of the Earth, which may be nearly half the Earth.
+
+Real Antennas gives us two cones as a guide to evaluate pointing losses. The primary (dark pink) cone is 1 half-power beamwidth in aperture; it has a 3 dB penalty (2× less reception) for being on the edge of it. The secondary (light pink) cone is 2 beamwidths in aperture, and has a 10 dB penalty (10× less reception) for being on the edge of it. Below are 2 pictures of the same antenna at their respective altitudes to show the different cones.
 ![image](https://github.com/user-attachments/assets/f0b32dc1-2402-4e84-b93a-fe209525ab49)
 ![image](https://github.com/user-attachments/assets/d053fd62-b062-43e3-b20f-1fea3b541e57)
 
