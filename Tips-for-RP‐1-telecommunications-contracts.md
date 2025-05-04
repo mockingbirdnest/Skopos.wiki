@@ -19,9 +19,11 @@ First off, let's cover some basic terminology. An omnidirectional antenna transm
 
 Near Future Exploration mod is recommended because of its wide selection of different antennas.
 
-Next term is beamwidth (here specifically the half-power beam width). Half the radio energy is getting focused inside of a cone, although it is not equally distributed within that cone. The beamwidth is the aperture $\alpha$ of that cone.
+Next term is beamwidth (here specifically the half-power beam width). Half the radio energy is getting focused inside of a cone, although it is not equally distributed within that cone. The beamwidth is the aperture (See Figure 1) of that cone.
 
-![image](https://i.imgur.com/JZ5jZMI.png)
+| Figure 1. A cone with aperture $$2\theta$$. |
+|---|
+| <img src=https://upload.wikimedia.org/wikipedia/commons/3/3d/Cone_with_labeled_Radius%2C_Height%2C_Angle_and_Side.svg width=400> |
 
 Now let's bring in some math.
 ![](https://i.imgur.com/7pypAtY.png)
