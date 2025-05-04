@@ -10,9 +10,9 @@ To the extent possible, the idea is for the constraints to be true mission requi
 
 # Overview
 
-In the [*Orbits and missions*](Design%3A-Orbits-and-Missions) section, we survey real-life missions, focusing on the varied mission profiles that can fulfill their objectives.
+In the [*Orbits and missions*](%5BTN%5D-2021-design-documents-‐-Orbits-and-Missions) section, we survey real-life missions, focusing on the varied mission profiles that can fulfill their objectives.
 
-We then focus on spacecraft, and specifically on instrumentation, in the [*Instruments*](Design%3A-Instruments) section.
+We then focus on spacecraft, and specifically on instrumentation, in the [*Instruments*](%5BTN%5D-2021-design-documents-‐-Instruments) section.
 The goal here is threefold:
 - to allow for reuse of spacecraft designs (or even actual spacecraft) across very different missions: where the *Orbits and missions* section was about the various orbits that can be used for a mission, this one is about the various missions that a spacecraft can perform;
 - to reduce part spam, since a plethora of mission-specific parts clutters parts lists and tech trees without bringing much;
