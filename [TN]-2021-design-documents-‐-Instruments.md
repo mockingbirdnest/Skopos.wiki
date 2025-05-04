@@ -1,6 +1,6 @@
 *Archive of the 2019–2021 design documents from https://github.com/Kerbalism/Skopos/wiki/Design, and earlier from https://github.com/Kerbalism/Kerbalism/wiki/Dev-~-Satellite-Contracts/.*
 
-The structure of this section does *not* mirror that of the [_Orbits and missions_](Design%3A-Orbits-and-missions) one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions; likewise radio is radio, and the same antenna can be used for communications as well as SAR (example: Magellan high gain).
+The structure of this section does *not* mirror that of the [_Orbits and missions_](%5BTN%5D-2021-design-documents-‐-Orbits-and-Missions) one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions; likewise radio is radio, and the same antenna can be used for communications as well as SAR (example: Magellan high gain).
 
 # Imagers
 
