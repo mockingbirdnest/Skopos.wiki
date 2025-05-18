@@ -32,7 +32,7 @@ Now let's bring in some math.
 In the foregoing figure, $$\alpha_i$$ is the angle subtended by the Earth from spacecraft $$i$$ located at $$S_i$$; $$R$$ is the radius of the Earth.
 The following treatment applies to both satellites $$i=1$$ and $$i=2$$, where we let $$S$$ stand for $$S_i$$ and $$\alpha$$ stand for $$\alpha_i$$. Let $$H$$ be the altitude of the spacecraft, $$H=SG$$.
 
-$$H=\frac{R}{\sin\ \frac{\alpha}{2}}-R=R\left(\frac{1}{\sin\ \frac{\alpha}{2}}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth $$\alpha$$, which allows the antenna to be able to see the entire visible disk of Earth.
+$$H=\frac{R}{\sin\ \frac{\alpha}{2}}-R=R\left(\frac{1}{\sin\ \frac{\alpha}{2}}-1\right)$$ - This equation is used to calculate the minimum orbit height for a given beamwidth $$\alpha$$, which allows the antenna to be able to see the visible disk of Earth.
 
 $$\alpha=2\ \arcsin\ \frac{R}{R+H}$$ - This equation is used to calculate the minimum antenna beamwidth for a given altitude $$H$$ (for example, when designing a geostationary satellite).
 
