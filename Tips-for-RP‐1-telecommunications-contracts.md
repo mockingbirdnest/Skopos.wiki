@@ -15,7 +15,7 @@ Always keep geometry in mind when designing your constellations. Satellites can 
 ## Spacecraft design
 
 ### How to choose the optimal antenna
-First off, let's cover some basic terminology. An omnidirectional antenna transmits in all directions equally. It's like a candle - it provides light in all directions, but this light isn't very bright. A directional antenna, on the other hand, transmits primarily in one direction - just like a flashlight. Omnidirectional antennas are easy to use, and they are sufficient for the early contracts, but they are never the best choice, unless you know exactly what are you doing.
+First off, let's cover some basic terminology. An omnidirectional antenna transmits in all directions equally (in KSP). It's like a candle - it provides light in all directions, but this light isn't very bright. A directional antenna, on the other hand, transmits primarily in one direction - just like a flashlight. Omnidirectional antennas are easy to use, and they are sufficient for the early contracts, but they are never the best choice, unless you know exactly what are you doing.
 
 Near Future Exploration mod is recommended because of its wide selection of different antennas.
 
