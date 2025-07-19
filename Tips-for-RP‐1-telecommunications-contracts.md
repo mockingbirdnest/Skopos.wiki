@@ -27,6 +27,8 @@ The power transmitted by a directional antenna pointed along some axis falls off
 | <img src=https://upload.wikimedia.org/wikipedia/commons/3/3d/Cone_with_labeled_Radius%2C_Height%2C_Angle_and_Side.svg width=400> |
 
 Now let's bring in some math.
+
+_(the github syntax for displaying the below equations occasionally breaks and makes them look very strange, if this happens then refresh the page)_
 ![](https://i.imgur.com/7pypAtY.png)
 
 In the foregoing figure, $$\alpha_i$$ is the angle subtended by the Earth from spacecraft $$i$$ located at $$S_i$$; $$R$$ is the radius of the Earth.
