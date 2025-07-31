@@ -1,6 +1,7 @@
 ## Constellation design
 
-A single satellite in MEO (at a sufficiently high altitude to be above the horizon for the stations to be linked) should be sufficient to satisfy all of the experimental contracts. However, bear in mind that once sustained connections are required, more satellites are needed. The following are possible:
+A single satellite in MEO with enough transit power to get the required data rate (omni transmitters are usually fine), in the right band for the ground stations, and at a sufficiently high altitude to be above the horizon for the stations to be linked for about 15 minutes per day should be sufficient to satisfy all of the experimental contracts.
+However, bear in mind that once sustained connections are required for the later contracts, more satellites are needed. The following are possible:
 - A constellation of satellites in inclined MEO,
 - A GEO satellite for each link (e.g., one above the Atlantic, one above the Pacific, etc.),
 - A Молния constellation.
